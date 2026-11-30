@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/web). This repository is archived: open issues and pull requests there.
+
 # @mirafive/web
 
 The MIRA FIVE browser SDK: consent-aware analytics and revenue attribution for websites and web
